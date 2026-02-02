@@ -46,10 +46,6 @@ const App: React.FC = () => {
           />
         )}
       </main>
-
-      <footer className="mt-12 text-center text-slate-400 text-sm pb-4">
-        <p>Powered by Gemini 2.5 Live API</p>
-      </footer>
     </div>
   );
 };
