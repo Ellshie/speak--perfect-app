@@ -1,0 +1,7 @@
+{
+  "name": "SpeakPerfect AI Tutor",
+  "description": "An interactive English pronunciation tutor using Gemini 2.5 Live API to listen, analyze, and correct your reading in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
